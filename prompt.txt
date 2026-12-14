@@ -1,0 +1,3 @@
+Build make.fun solver fresh test commit local, no upload/submit. User cleared flags ("Gas semua flag pipeline submit" 14:14 WIB 12 Dec).
+Word Frequency slug u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636 $2 3 places dl Fri 18 Dec 09:00 FREE. Kit ~/workspace/makefun/kit-word-freq-20261214/.
+Read RULES exactly (Node version, I/O, tie-breaks, limits, ranking). Init ~/workspace/makefun/word-freq-20261214-repo/. Fast exact top-10 fresh, no STATE/scout/sibling/live. Test examples+edge+bench. README/prompt/LICENSE per kit (size-ranked may skip). ≥1 muse.edit ≥2 msgs. Commit REPORT approach tests HEAD blocker.
